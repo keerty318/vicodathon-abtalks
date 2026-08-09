@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Day 12 — ABTalks</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand"><span class="brand-mark">AB</span> ABTalks</a>
+    <nav class="nav-links">
+      <a href="index.html">About</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="day12.html" class="active">Today's task</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="dashboard.html" class="btn btn-ghost nav-cta">Dashboard</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">About</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="day12.html">Today's task</a>
+  </div>
+</header>
+
+<main class="container">
+  <div class="app-header">
+    <p class="breadcrumb mb-0"><a href="dashboard.html">Dashboard</a> / Day 12</p>
+    <div class="app-title">
+      <div>
+        <span class="eyebrow">Challenge day 12 of 60</span>
+        <h1>Build a Weather Snapshot Widget</h1>
+        <p class="app-sub mb-0">Fetch live weather for one city and display it in a clean card. Ship it, then prove it below.</p>
+      </div>
+      <span class="pill not-started" id="statusPill">Not started</span>
+    </div>
+  </div>
+
+  <div class="day-grid" style="padding-top:16px;">
+    <!-- ===================== MAIN COLUMN ===================== -->
+    <div class="grid" style="gap:20px;">
+
+      <div class="card">
+        <h3 style="font-size:1.05rem;">What you're building</h3>
+        <p>
+          A single-page widget that shows the current weather for one city of your choice: temperature, condition,
+          and a matching icon or emoji. Use any free weather API or a mocked JSON object if you're offline — the
+          goal today is clean data-to-UI rendering, not the data source.
+        </p>
+        <h3 style="font-size:1.05rem;">Requirements checklist</h3>
+        <p class="small text-muted mt-0">Check off each item as you finish it. Your progress saves automatically.</p>
+        <div class="checklist" id="checklist">
+          <label class="check-item" data-id="c1">
+            <input type="checkbox" />
+            <span class="check-box"></span>
+            <span class="ctext">Widget shows city name, temperature, and condition</span>
+          </label>
+          <label class="check-item" data-id="c2">
+            <input type="checkbox" />
+            <span class="check-box"></span>
+            <span class="ctext">Layout is mobile-friendly at 390px width</span>
+          </label>
+          <label class="check-item" data-id="c3">
+            <input type="checkbox" />
+            <span class="check-box"></span>
+            <span class="ctext">Loading and error states are handled, not left blank</span>
+          </label>
+          <label class="check-item" data-id="c4">
+            <input type="checkbox" />
+            <span class="check-box"></span>
+            <span class="ctext">Code is committed with a clear commit message</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- ===================== PROOF SUBMISSION ===================== -->
+      <div class="card">
+        <h3 style="font-size:1.05rem;">Submit your proof</h3>
+        <p class="small text-muted mt-0">Paste both links once you've pushed your code and posted about it. Both feed your Proof Score.</p>
+
+        <div class="field" id="githubField">
+          <label for="githubUrl">GitHub repository or commit URL</label>
+          <input type="url" id="githubUrl" placeholder="https://github.com/yourname/weather-widget" />
+          <span class="field-hint">Link the repo, or a specific commit for extra clarity.</span>
+          <span class="field-ok">✓ Looks like a valid GitHub link</span>
+        </div>
+
+        <div class="field" id="linkedinField">
+          <label for="linkedinUrl">LinkedIn post URL</label>
+          <input type="url" id="linkedinUrl" placeholder="https://www.linkedin.com/posts/yourname_..." />
+          <span class="field-hint">Share what you built and one thing you learned.</span>
+          <span class="field-ok">✓ Looks like a valid LinkedIn link</span>
+        </div>
+
+        <div class="flex gap-12" style="flex-wrap:wrap;">
+          <button class="btn btn-primary" id="markCompleteBtn">Mark task complete</button>
+          <button class="btn btn-ghost" id="saveDraftBtn">Save draft</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SIDEBAR: PROOF SCORE ===================== -->
+    <div class="grid" style="gap:20px;">
+      <div class="card proof-score-card">
+        <div class="proof-score-top">
+          <div class="ring" id="proofRing"><div class="ring-inner"><b id="proofScoreNum">0</b><span>/ 100</span></div></div>
+          <div>
+            <h3 class="mb-0" style="font-size:1rem;">Proof Score</h3>
+            <p class="small mb-0" id="proofScoreDesc">How strong is today's evidence?</p>
+          </div>
+        </div>
+        <div class="proof-breakdown">
+          <div class="breakdown-row">
+            <span class="b-label">Checklist done</span>
+            <div class="b-bar"><span id="barTask" style="width:0%"></span></div>
+            <span class="b-val" id="valTask">0/25</span>
+          </div>
+          <div class="breakdown-row">
+            <span class="b-label">GitHub proof</span>
+            <div class="b-bar"><span id="barGithub" style="width:0%"></span></div>
+            <span class="b-val" id="valGithub">0/40</span>
+          </div>
+          <div class="breakdown-row">
+            <span class="b-label">LinkedIn proof</span>
+            <div class="b-bar"><span id="barLinkedin" style="width:0%"></span></div>
+            <span class="b-val" id="valLinkedin">0/35</span>
+          </div>
+        </div>
+        <p class="small text-muted mb-0" style="border-top:1px solid var(--border); padding-top:12px;">
+          Checklist shows you finished the work. GitHub shows it's real. LinkedIn shows you can explain it —
+          that's why it carries real weight, not just a bonus point.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3 style="font-size:1rem;">Progress context</h3>
+        <div class="flex justify-between small" style="margin-bottom:6px;"><span class="text-muted">Days completed</span><span>11 / 60</span></div>
+        <div class="progress-bar" style="margin-bottom:14px;"><span style="width:18%"></span></div>
+        <div class="flex justify-between small" style="margin-bottom:6px;"><span class="text-muted">Current streak</span><span>5 days</span></div>
+        <div class="flex justify-between small"><span class="text-muted">Days remaining</span><span>48</span></div>
+      </div>
+
+      <div class="day-nav">
+        <a href="dashboard.html" class="btn btn-ghost">← Dashboard</a>
+        <a href="dashboard.html" class="btn btn-ghost">Day 13 →</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <div class="brand"><span class="brand-mark">AB</span> ABTalks</div>
+    <div class="small"><a href="dashboard.html">← Back to dashboard</a></div>
+  </div>
+</footer>
+
+<div class="toast-stack" id="toastStack"></div>
+
+<script src="script.js"></script>
+<script>initDayPage();</script>
+</body>
+</html>

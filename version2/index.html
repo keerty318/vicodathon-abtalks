@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ABTalks — The 60-Day Build in Public Challenge</title>
+<meta name="description" content="ABTalks is a 60-day challenge where students build one small project a day and prove it with GitHub commits and a LinkedIn post." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===================== NAVBAR ===================== -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">AB</span>
+      ABTalks
+    </a>
+    <nav class="nav-links">
+      <a href="#how-it-works">How it works</a>
+      <a href="#benefits">Benefits</a>
+      <a href="#proof">Proof</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="dashboard.html" class="btn btn-primary nav-cta">Join the challenge</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#how-it-works">How it works</a>
+    <a href="#benefits">Benefits</a>
+    <a href="#proof">Proof</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="dashboard.html" class="btn btn-primary">Join the challenge</a>
+  </div>
+</header>
+
+<main>
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow"><span class="dot"></span> Cohort 4 is open · 1,842 students building</span>
+      <h1>Stop learning to code. <span class="accent">Start proving you can.</span></h1>
+      <p class="hero-sub">
+        ABTalks is a 60-day challenge for students who are tired of tutorials that go nowhere.
+        One small build a day, posted to GitHub and LinkedIn, so your work — not your resume — does the talking.
+      </p>
+      <div class="hero-actions">
+        <a href="dashboard.html" class="btn btn-primary">Start Day 1 — it's free</a>
+        <a href="#how-it-works" class="btn btn-ghost">See how it works</a>
+      </div>
+      <div class="hero-meta">
+        <div><strong>60</strong> days, one task each</div>
+        <div><strong>2</strong> proofs per day — GitHub + LinkedIn</div>
+        <div><strong>0</strong> cost to join</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 60-DAY EXPLAINER ===================== -->
+  <section id="challenge">
+    <div class="container explainer grid-2" style="align-items:center;">
+      <div class="explainer-copy">
+        <span class="eyebrow">The challenge</span>
+        <h2>60 days. 60 tiny, real projects.</h2>
+        <p>
+          Every day you get one focused build — small enough to finish in a few hours, real enough to put on your
+          portfolio. No fluff, no filler weeks. By day 60 you have 60 commits and 60 LinkedIn posts that show a
+          hiring manager exactly how you think, not just what you know.
+        </p>
+        <p>Miss a day? The tracker just marks it — no penalties, no shame. You pick the streak back up tomorrow.</p>
+        <a href="dashboard.html" class="btn btn-primary">View a sample dashboard</a>
+      </div>
+      <div class="explainer-visual">
+        <div class="flex justify-between items-center">
+          <strong class="small text-muted">Day 12 of 60</strong>
+          <strong class="small" style="color:var(--blue-dark)">18% complete</strong>
+        </div>
+        <div class="day-track" id="dayTrack" aria-hidden="true"></div>
+        <p class="small text-muted mb-0">Each square is one day. Filled = shipped and proven. Outlined = today.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <section id="how-it-works">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How it works</span>
+        <h2>The daily loop that builds a portfolio</h2>
+      </div>
+      <div class="grid grid-4">
+        <div class="card step-card">
+          <span class="step-num">STEP 1</span>
+          <h3>Open today's task</h3>
+          <p>A scoped build brief lands in your dashboard — clear requirements, no guessing what "done" means.</p>
+        </div>
+        <div class="card step-card">
+          <span class="step-num">STEP 2</span>
+          <h3>Build it</h3>
+          <p>Work in your own editor, your own stack. The task is the spec — how you build it is up to you.</p>
+        </div>
+        <div class="card step-card">
+          <span class="step-num">STEP 3</span>
+          <h3>Prove it</h3>
+          <p>Push to GitHub and post a short LinkedIn recap. This is what makes your progress verifiable, not just claimed.</p>
+        </div>
+        <div class="card step-card">
+          <span class="step-num">STEP 4</span>
+          <h3>Get your Proof Score</h3>
+          <p>A same-day score shows how strong your evidence is, so you always know if you actually shipped or just tinkered.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WHY GITHUB + LINKEDIN ===================== -->
+  <section id="proof">
+    <div class="container grid grid-2" style="align-items:center;">
+      <div>
+        <span class="eyebrow">Why proof matters</span>
+        <h2 style="font-size:clamp(1.6rem,4.5vw,2.3rem)">Anyone can say they're learning. Commits and posts show it.</h2>
+        <p>
+          A certificate proves you finished a course. A GitHub commit proves you can build. A LinkedIn post proves
+          you can explain what you built — the exact skill that gets you noticed in an interview.
+        </p>
+        <p>ABTalks scores both, every day, so your consistency becomes a visible track record instead of a private habit.</p>
+      </div>
+      <div class="grid" style="gap:16px;">
+        <div class="card flex gap-16 items-center">
+          <div class="benefit-icon" style="font-size:1.4rem;">⌥</div>
+          <div>
+            <h3 class="mb-0" style="font-size:1rem;">GitHub = receipts</h3>
+            <p class="mb-0 small">A commit history recruiters can actually open and read.</p>
+          </div>
+        </div>
+        <div class="card flex gap-16 items-center">
+          <div class="benefit-icon" style="font-size:1.4rem;">in</div>
+          <div>
+            <h3 class="mb-0" style="font-size:1rem;">LinkedIn = reach</h3>
+            <p class="mb-0 small">Daily posts build a public log that recruiters find before you apply.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BENEFITS ===================== -->
+  <section id="benefits">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Why join</span>
+        <h2>What 60 days of proof actually gets you</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="card benefit-card">
+          <div class="benefit-icon">🗂</div>
+          <h3>A real portfolio</h3>
+          <p>60 shipped builds beat one half-finished "big project" every time a recruiter opens your profile.</p>
+        </div>
+        <div class="card benefit-card">
+          <div class="benefit-icon">🔥</div>
+          <h3>A consistency habit</h3>
+          <p>Streaks and daily tasks turn "I should code more" into a routine you don't have to think about.</p>
+        </div>
+        <div class="card benefit-card">
+          <div class="benefit-icon">👀</div>
+          <h3>Visibility, not vanity</h3>
+          <p>Public posts mean your growth is seen by people who hire — not just tracked in a private notebook.</p>
+        </div>
+        <div class="card benefit-card">
+          <div class="benefit-icon">🤝</div>
+          <h3>Peer accountability</h3>
+          <p>Standing and streaks are visible to your cohort, so momentum comes from more than willpower alone.</p>
+        </div>
+        <div class="card benefit-card">
+          <div class="benefit-icon">🧩</div>
+          <h3>Bite-sized scope</h3>
+          <p>Every task is sized for one focused session — no more abandoned repos from projects that were too big.</p>
+        </div>
+        <div class="card benefit-card">
+          <div class="benefit-icon">📈</div>
+          <h3>A score you can improve</h3>
+          <p>Proof Score gives daily, honest feedback on how strong your evidence is — not just whether you showed up.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SOCIAL PROOF ===================== -->
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Trust</span>
+        <h2>Students who stuck it out</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="card quote-card">
+          <p>"I stopped collecting course certificates and started collecting commits. That's what actually got me interview callbacks."</p>
+          <div class="quote-by"><span class="quote-avatar">R</span> Riya, Day 60 finisher</div>
+        </div>
+        <div class="card quote-card">
+          <p>"The daily LinkedIn post felt awkward for about a week. Then a recruiter messaged me from one of them."</p>
+          <div class="quote-by"><span class="quote-avatar">K</span> Karthik, Day 45 finisher</div>
+        </div>
+        <div class="card quote-card">
+          <p>"Missing day 6 didn't kill my streak the way I thought it would. I just kept going the next morning."</p>
+          <div class="quote-by"><span class="quote-avatar">S</span> Sana, Day 38, in progress</div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px;">
+        <div class="stat-row">
+          <div class="stat"><b>1,842</b><span>students in this cohort</span></div>
+          <div class="stat"><b>26,400+</b><span>commits logged</span></div>
+          <div class="stat"><b>9,100+</b><span>LinkedIn proofs posted</span></div>
+          <div class="stat"><b>68%</b><span>reach day 30 or beyond</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FINAL CTA ===================== -->
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <h2>Day 1 takes ten minutes. Day 60 changes your resume.</h2>
+        <p class="text-muted" style="max-width:44ch;margin:0 auto;">Free to join. No backend, no login wall for this demo — jump straight into the dashboard.</p>
+        <a href="dashboard.html" class="btn btn-primary">Join the 60-day challenge</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <div class="brand"><span class="brand-mark">AB</span> ABTalks</div>
+    <div class="small">Built for the ABTalks Vibe Code Hackathon · Problem Statement 1: Redesign ABTalks</div>
+  </div>
+</footer>
+
+<div class="toast-stack" id="toastStack"></div>
+
+<script src="script.js"></script>
+<script>
+  // Paint the "60 tiny squares" explainer strip — first 15 days shown, day 12 = today.
+  renderDayTrack('dayTrack', 15, 11, 11);
+</script>
+</body>
+</html>
