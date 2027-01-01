@@ -2,6 +2,14 @@
 
 A mobile-first redesign concept for ABTalks, a 60-day coding challenge where students build consistently and maintain visible proof of their work through GitHub commits and LinkedIn posts.
 
+## 🌐 Live Demo
+
+🔗 [Explore ABTalks Student Challenge](https://vicodathon-eta.vercel.app/)
+
+## 🎥 Project Demonstration
+
+🔗 [Watch VicoDathon Demo](https://drive.google.com/file/d/1_L9fccdp3_31pNbNCWJv83GwUNZuVXsm/view?usp=sharing)
+
 ## Problem
 
 Students often struggle to maintain consistency and demonstrate their learning to recruiters.
